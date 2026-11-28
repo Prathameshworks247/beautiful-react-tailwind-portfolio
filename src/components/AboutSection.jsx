@@ -12,23 +12,37 @@ export const AboutSection = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
           <div className="space-y-6">
             <h3 className="text-2xl font-semibold">
-              Backend & Full-Stack · AI Systems
+              Backend & Systems Software Engineer
             </h3>
 
             <p className="text-muted-foreground">
-              I design and build backend services, APIs, and data pipelines—from
-              FastAPI and Node/Express to MongoDB, PostgreSQL, and Supabase. I
-              can ship full-stack applications with JWT/RBAC, validation, and
-              scalable ingestion workflows so products run reliably end to end.
+              I'm a Software Engineering Apprentice at Boeing, writing embedded C
+              for ARINC 653 partitioned applications on Deos RTOS, and a B.Tech
+              student in Data Science & AI (Minor in Quantum Computing) at IIIT
+              Dharwad.
             </p>
 
             <p className="text-muted-foreground">
-              On the AI side, I build RAG pipelines with LangChain and FAISS,
-              chunking and embedding strategies, and LLM integrations for
-              search, Q&A, and code intelligence. I can also implement ML models
-              (TensorFlow, scikit-learn), vision architectures, and data quality
-              and validation pipelines.
+              I like building systems from the ground up: an event-driven payment
+              gateway with FastAPI, RabbitMQ and Celery, a Redis-compatible
+              server in pure Go, and benchmarks that measure what wire formats
+              actually cost. I also build RAG pipelines and ML models.
             </p>
+
+            <ul className="text-muted-foreground text-left list-disc pl-5 space-y-1">
+              <li>
+                <span className="text-foreground font-medium">Winner</span>,
+                Inter-IIIT National Hackathon 2026 (1st among 22 IIITs)
+              </li>
+              <li>
+                <span className="text-foreground font-medium">Max Rank 88</span>,
+                Amazon ML Challenge 2025 (top 0.35% of 84,000+ teams)
+              </li>
+              <li>
+                <span className="text-foreground font-medium">Winner</span>, CODA
+                (Clash of Data Analysts) 2024 (1st among 60+ teams)
+              </li>
+            </ul>
 
             <div className="flex flex-col sm:flex-row gap-4 pt-4 justify-center">
               <a href="#contact" className="cosmic-button">
@@ -36,7 +50,7 @@ export const AboutSection = () => {
               </a>
 
               <a
-                href="https://drive.google.com/file/d/1D-BXAEuQetHSMkGS_EmLwEsYg8Ntj-bR/view?usp=sharing"
+                href="/Prathamesh_Patil_SWE_Resume.pdf"
                 className="px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -53,11 +67,11 @@ export const AboutSection = () => {
                   <Code className="h-6 w-6 text-primary" />
                 </div>
                 <div className="text-left">
-                  <h4 className="font-semibold text-lg">Backend & Full-Stack</h4>
+                  <h4 className="font-semibold text-lg">Backend & Distributed Systems</h4>
                   <p className="text-muted-foreground">
-                    REST/GraphQL APIs (FastAPI, Node, Express), auth (JWT,
-                    RBAC), databases (MongoDB, PostgreSQL, Supabase), and
-                    frontends (React, Next.js). End-to-end apps from API to UI.
+                    FastAPI, Node.js and Go services; PostgreSQL, Redis,
+                    RabbitMQ and Celery; idempotent APIs, retries, event logs,
+                    and Docker/AWS deployments.
                   </p>
                 </div>
               </div>
@@ -68,11 +82,11 @@ export const AboutSection = () => {
                   <User className="h-6 w-6 text-primary" />
                 </div>
                 <div className="text-left">
-                  <h4 className="font-semibold text-lg">AI & RAG</h4>
+                  <h4 className="font-semibold text-lg">Systems & Embedded</h4>
                   <p className="text-muted-foreground">
-                    RAG pipelines with LangChain and FAISS, chunking and
-                    embeddings, and LLM integration for search, Q&A, and
-                    code intelligence.
+                    Embedded C on Deos RTOS (ARINC 653, DO-178C), a Redis
+                    clone in Go, CUDA kernels, and protocol-level work like
+                    RESP and Protocol Buffers.
                   </p>
                 </div>
               </div>
@@ -83,11 +97,11 @@ export const AboutSection = () => {
                   <Briefcase className="h-6 w-6 text-primary" />
                 </div>
                 <div className="text-left">
-                  <h4 className="font-semibold text-lg">ML & Data</h4>
+                  <h4 className="font-semibold text-lg">AI & ML</h4>
                   <p className="text-muted-foreground">
-                    ML models (TensorFlow, scikit-learn), vision (ResNet, ViT),
-                    quantum ML (PennyLane), and data pipelines with validation
-                    and quality checks.
+                    RAG pipelines (LangChain, FAISS), PyTorch and scikit-learn
+                    models, and hybrid ResNet + ViT + quantum research for
+                    cyclone intensity estimation.
                   </p>
                 </div>
               </div>

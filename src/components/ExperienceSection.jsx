@@ -2,15 +2,26 @@ import { Briefcase, Calendar, MapPin } from "lucide-react";
 
 const experiences = [
   {
+    id: 0,
+    company: "Boeing",
+    role: "Software Engineering Apprentice",
+    location: "Bengaluru",
+    period: "June 2026 – Present",
+    bullets: [
+      "Developed embedded C software for an ARINC 653 partitioned self-test application on Deos RTOS, covering partition lifecycle, multi-process scheduling, and a command-driven framework dispatching ~100 test cases over UDP",
+      "Co-developed embedded C drivers for testing aircraft Line Replaceable Unit (LRU) interfaces, plus a UDP logging subsystem and an inter-process command/sync layer, following DO-178C practices",
+    ],
+  },
+  {
     id: 1,
     company: "Hindustan Aeronautics Limited (HAL)",
-    role: "AI Engineer Intern",
+    role: "Software Engineering Intern",
     location: "Bengaluru",
     period: "Summer 2025",
     bullets: [
       "Built a RAG-based Snag Rectification System (LangChain + FAISS) on 18,000+ historical records, achieving 90% retrieval accuracy",
+      "Used metadata-aware chunking and vector indexing to minimise LLM hallucinations",
       "Developed a secure MERN interface with JWT-based RBAC, reducing manual troubleshooting time by 60%",
-      "Implemented metadata-aware chunking and vector indexing to minimize LLM hallucinations",
     ],
   },
   {
@@ -32,7 +43,7 @@ const experiences = [
     location: "Dharwad",
     period: "Jan 2025 – Present",
     bullets: [
-      "Researching a hybrid architecture combining ResNet-50, Vision Transformer, and Quantum Neural Networks (PennyLane) for cyclone intensity estimation from multispectral satellite imagery",
+      "Developing a hybrid ResNet-50 + Vision Transformer + Quantum Neural Network model for cyclone intensity estimation from multispectral satellite imagery, benchmarked against CNN-only and ViT-only baselines (MAE/RMSE)",
     ],
   },
 ];
@@ -46,8 +57,8 @@ export const ExperienceSection = () => {
         </h2>
 
         <p className="text-center text-muted-foreground mb-12 max-w-2xl mx-auto">
-          Internships and research roles where I've built RAG systems, data
-          pipelines, and hybrid ML architectures.
+          From embedded avionics software at Boeing to RAG systems, data
+          pipelines, and hybrid ML research.
         </p>
 
         <div className="space-y-8">

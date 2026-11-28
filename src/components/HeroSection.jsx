@@ -28,9 +28,9 @@ export const HeroSection = () => {
           </h1>
 
           <p className="text-lg md:text-xl text-muted-foreground max-2-2xl mx-auto opacity-0 animate-fade-in-delay-3">
-            B.Tech in Data Science & AI at IIIT Dharwad. Building RAG systems,
-            full-stack apps, and ML solutions. Former AI Engineer Intern at HAL,
-            Research Fellow in hybrid vision–quantum architectures.
+            Backend & Systems Software Engineer. Software Engineering Apprentice
+            at Boeing, B.Tech in Data Science & AI at IIIT Dharwad. I build
+            distributed backends, systems from scratch, and AI pipelines.
           </p>
 
           <div className="pt-4 opacity-0 animate-fade-in-delay-4">

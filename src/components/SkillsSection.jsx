@@ -3,24 +3,32 @@ import { cn } from "@/lib/utils";
 
 const skills = [
   { name: "Python", category: "languages" },
-  { name: "JavaScript/TypeScript", category: "languages" },
-  { name: "C++", category: "languages" },
+  { name: "Go", category: "languages" },
+  { name: "C / C++", category: "languages" },
+  { name: "JavaScript / TypeScript", category: "languages" },
   { name: "SQL", category: "languages" },
-  { name: "React", category: "frontend" },
-  { name: "Next.js", category: "frontend" },
   { name: "FastAPI", category: "backend" },
   { name: "Node.js / Express", category: "backend" },
-  { name: "RAG / LangChain", category: "ml" },
-  { name: "FAISS", category: "ml" },
-  { name: "TensorFlow / scikit-learn", category: "ml" },
-  { name: "Gemini API / HuggingFace", category: "ml" },
-  { name: "PennyLane (Quantum)", category: "ml" },
-  { name: "Docker / Kubernetes", category: "tools" },
-  { name: "Kafka / Redis / Git / CI/CD", category: "tools" },
-  { name: "MongoDB / PostgreSQL", category: "tools" },
+  { name: "REST APIs / WebSockets", category: "backend" },
+  { name: "Protocol Buffers", category: "backend" },
+  { name: "Microservices / Concurrency", category: "backend" },
+  { name: "pytest", category: "backend" },
+  { name: "PostgreSQL", category: "data" },
+  { name: "Redis", category: "data" },
+  { name: "MongoDB", category: "data" },
+  { name: "RabbitMQ / Celery", category: "data" },
+  { name: "AWS", category: "devops" },
+  { name: "Docker / Linux", category: "devops" },
+  { name: "CI/CD / Git", category: "devops" },
+  { name: "Prometheus / Grafana", category: "devops" },
+  { name: "Distributed Systems / System Design", category: "systems" },
+  { name: "Operating Systems / Networks", category: "systems" },
+  { name: "Embedded C / RTOS", category: "systems" },
+  { name: "RAG / LangChain / FAISS", category: "ai" },
+  { name: "PyTorch / scikit-learn", category: "ai" },
 ];
 
-const categories = ["all", "languages", "frontend", "backend", "ml", "tools"];
+const categories = ["all", "languages", "backend", "data", "devops", "systems", "ai"];
 
 export const SkillsSection = () => {
   const [activeCategory, setActiveCategory] = useState("all");
