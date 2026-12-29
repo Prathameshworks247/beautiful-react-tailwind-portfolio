@@ -1,50 +1,57 @@
-import { ArrowDown } from "lucide-react";
+import { AI_RESUME, EMAIL, SWE_RESUME, socials } from "@/lib/links";
 
 export const HeroSection = () => {
   return (
     <section
       id="hero"
-      className="relative min-h-screen flex flex-col items-center justify-center px-4"
+      className="mx-auto grid max-w-6xl items-center gap-12 px-6 py-20 md:min-h-[85vh] md:grid-cols-[3fr_2fr]"
     >
-      <div className="container max-w-4xl mx-auto text-center z-10">
-        <div className="space-y-6">
-          <div className="flex justify-center opacity-0 animate-fade-in">
-            <img
-              src="/profile.png"
-              alt="Prathamesh Patil"
-              className="w-36 h-36 md:w-44 md:h-44 rounded-full object-cover border-4 border-primary/30 shadow-xl ring-4 ring-background/50"
-            />
-          </div>
-          <h1 className="text-4xl md:text-6xl font-bold tracking-tight">
-            <span className="opacity-0 animate-fade-in"> Hi, I'm</span>
-            <span className="text-primary opacity-0 animate-fade-in-delay-1">
-              {" "}
-              Prathamesh
-            </span>
-            <span className="text-gradient ml-2 opacity-0 animate-fade-in-delay-2">
-              {" "}
-              Patil
-            </span>
-          </h1>
+      <div>
+        <h1 className="font-display text-[clamp(4.5rem,11vw,9rem)] uppercase leading-[0.88]">
+          Prathamesh
+          <br />
+          Patil
+        </h1>
 
-          <p className="text-lg md:text-xl text-muted-foreground max-2-2xl mx-auto opacity-0 animate-fade-in-delay-3">
-            Backend & Systems Software Engineer. Software Engineering Apprentice
-            at Boeing, B.Tech in Data Science & AI at IIIT Dharwad. I build
-            distributed backends, systems from scratch, and AI pipelines.
-          </p>
+        <p className="mt-8 max-w-xl border-l-4 border-accent pl-5 leading-relaxed">
+          Backend, systems and AI engineer who likes{" "}
+          <span className="highlight">building from scratch</span>: from{" "}
+          <strong>payment gateways</strong> and a <strong>Redis in Go</strong> to{" "}
+          <strong>multilingual voice AI</strong>. Software Engineering Apprentice
+          at <strong>Boeing</strong>.
+        </p>
 
-          <div className="pt-4 opacity-0 animate-fade-in-delay-4">
-            <a href="#projects" className="cosmic-button">
-              View My Work
+        <a href={EMAIL} className="brutal-button mt-8">
+          Let&apos;s talk →
+        </a>
+
+        <div className="mt-8 flex flex-wrap gap-6">
+          {socials.map((s) => (
+            <a
+              key={s.name}
+              href={s.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="brutal-link"
+            >
+              {s.name}
             </a>
-          </div>
+          ))}
+          {/* The corner ribbons cover these on wider screens. */}
+          <a href={SWE_RESUME} target="_blank" rel="noopener noreferrer" className="brutal-link md:hidden">
+            SWE Resume
+          </a>
+          <a href={AI_RESUME} target="_blank" rel="noopener noreferrer" className="brutal-link md:hidden">
+            AI Resume
+          </a>
         </div>
       </div>
 
-      <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 flex flex-col items-center animate-bounce">
-        <span className="text-sm text-muted-foreground mb-2"> Scroll </span>
-        <ArrowDown className="h-5 w-5 text-primary" />
-      </div>
+      <img
+        src="/profile.png"
+        alt="Prathamesh Patil"
+        className="aspect-square w-full max-w-md border-4 border-foreground object-cover object-[50%_35%] grayscale transition duration-500 hover:grayscale-0"
+      />
     </section>
   );
 };
