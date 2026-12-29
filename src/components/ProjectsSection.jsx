@@ -1,8 +1,6 @@
-// Newest first, dated by when each GitHub repo was created.
 const projects = [
   {
     title: "Kutumb",
-    date: "Dec 2026",
     description:
       "Family group calls where everyone hears everyone else in their own language, in a clone of the speaker's voice. 12 Indian languages, any to any, about 2 seconds from end of speech to translated audio.",
     image: "kutumb",
@@ -12,49 +10,7 @@ const projects = [
     live: "https://kutumb-mu.vercel.app",
   },
   {
-    title: "TileGEMM",
-    date: "Oct 2026",
-    description:
-      "Naive and shared-memory tiled CUDA kernels for matrix multiplication. At N=2048 on a Tesla T4, tiling runs 1.9x faster than naive and 70x faster than the CPU baseline, with cuBLAS as the ceiling.",
-    image: "tilegemm",
-    alt: "TileGEMM benchmark comparing naive, tiled and cuBLAS times",
-    tags: ["CUDA", "C++", "cuBLAS"],
-    repo: "TileGEMM",
-  },
-  {
-    title: "WireWeight",
-    date: "Sep 2026",
-    description:
-      "A live driver tracker built twice behind one swappable codec: JSON and Protocol Buffers. Protobuf cut payloads by 67% (52 vs 159 B) and median relay latency by 24% on a congested link.",
-    image: "wireweight",
-    alt: "WireWeight benchmark output comparing JSON and Protobuf size and speed",
-    tags: ["Node.js", "WebSockets", "Protocol Buffers"],
-    repo: "WireWeight",
-  },
-  {
-    title: "Vaultix",
-    date: "Jul 2026",
-    description:
-      "Event-driven payment gateway with idempotent APIs, an append-only event log and Celery chains for fraud checks, receipts and refunds. Backoff retries, row-level locking and HMAC-signed webhooks.",
-    image: "vaultix",
-    alt: "Vaultix API documentation listing merchant, payment and refund endpoints",
-    tags: ["FastAPI", "PostgreSQL", "RabbitMQ", "Celery", "Docker"],
-    repo: "Vaultix",
-    live: "https://vaultix-api-0q43.onrender.com/docs",
-  },
-  {
-    title: "Engram",
-    date: "Jul 2026",
-    description:
-      "Redis-compatible data store in Go, standard library only, with a hand-written RESP2 codec. MULTI/EXEC with WATCH, leader-follower replication, blocking reads, and RDB/AOF durability.",
-    image: "engram",
-    alt: "redis-cli session running commands against Engram and its replica",
-    tags: ["Go", "RESP", "Concurrency", "Replication"],
-    repo: "Engram",
-  },
-  {
     title: "ChessMorph",
-    date: "Apr 2026",
     description:
       "Explore a Beta-VAE's 16-dimensional latent space of chess pieces with sliders, presets and smooth A to B morphing, served in real time by FastAPI and ONNX Runtime.",
     image: "chessmorph",
@@ -65,7 +21,6 @@ const projects = [
   },
   {
     title: "Velocity-OCR",
-    date: "Feb 2026",
     description:
       "Layout-aware OCR that detects text, tables, figures and formulas, then routes each to its own handler and returns structured JSON. 57.8 pages/min on an NVIDIA H200.",
     image: "velocity-ocr",
@@ -74,8 +29,35 @@ const projects = [
     repo: "Velocity-OCR",
   },
   {
+    title: "Agility",
+    description:
+      "Code review that runs as you code in VS Code, using AST-based chunking and FAISS retrieval to ground LLM suggestions, and shows the results live on a sprint board.",
+    image: "agility",
+    alt: "Agility landing page: Review as you code. Visibility on the board.",
+    tags: ["VS Code", "Next.js", "FastAPI", "LangChain", "FAISS"],
+    repo: "AGILITY",
+  },
+  {
+    title: "Vaultix",
+    description:
+      "Event-driven payment gateway with idempotent APIs, an append-only event log and Celery chains for fraud checks, receipts and refunds. Backoff retries, row-level locking and HMAC-signed webhooks.",
+    image: "vaultix",
+    alt: "Vaultix API documentation listing merchant, payment and refund endpoints",
+    tags: ["FastAPI", "PostgreSQL", "RabbitMQ", "Celery", "Docker"],
+    repo: "Vaultix",
+    live: "https://vaultix-api-0q43.onrender.com/docs",
+  },
+  {
+    title: "Engram",
+    description:
+      "Redis-compatible data store in Go, standard library only, with a hand-written RESP2 codec. MULTI/EXEC with WATCH, leader-follower replication, blocking reads, and RDB/AOF durability.",
+    image: "engram",
+    alt: "redis-cli session running commands against Engram and its replica",
+    tags: ["Go", "RESP", "Concurrency", "Replication"],
+    repo: "Engram",
+  },
+  {
     title: "MedAI",
-    date: "Jan 2026",
     description:
       "Healthcare platform with doctor and patient portals: AI-assisted diagnosis, live consultation transcription and a 12-language voice chatbot. Winner, Inter-IIIT Hackathon 2026.",
     image: "medai",
@@ -87,7 +69,6 @@ const projects = [
   },
   {
     title: "Mooddit",
-    date: "Nov 2025",
     description:
       "Reddit sentiment intelligence: RoBERTa sentiment analysis, time-series trend forecasting, and a RAG pipeline that grounds Gemini answers in real discussions.",
     image: "mooddit",
@@ -97,14 +78,22 @@ const projects = [
     live: "https://mooddit.vercel.app/",
   },
   {
-    title: "Agility",
-    date: "Aug 2025",
+    title: "WireWeight",
     description:
-      "Code review that runs as you code in VS Code, using AST-based chunking and FAISS retrieval to ground LLM suggestions, and shows the results live on a sprint board.",
-    image: "agility",
-    alt: "Agility landing page: Review as you code. Visibility on the board.",
-    tags: ["VS Code", "Next.js", "FastAPI", "LangChain", "FAISS"],
-    repo: "AGILITY",
+      "A live driver tracker built twice behind one swappable codec: JSON and Protocol Buffers. Protobuf cut payloads by 67% (52 vs 159 B) and median relay latency by 24% on a congested link.",
+    image: "wireweight",
+    alt: "WireWeight benchmark output comparing JSON and Protobuf size and speed",
+    tags: ["Node.js", "WebSockets", "Protocol Buffers"],
+    repo: "WireWeight",
+  },
+  {
+    title: "TileGEMM",
+    description:
+      "Naive and shared-memory tiled CUDA kernels for matrix multiplication. At N=2048 on a Tesla T4, tiling runs 1.9x faster than naive and 70x faster than the CPU baseline, with cuBLAS as the ceiling.",
+    image: "tilegemm",
+    alt: "TileGEMM benchmark comparing naive, tiled and cuBLAS times",
+    tags: ["CUDA", "C++", "cuBLAS"],
+    repo: "TileGEMM",
   },
 ];
 
@@ -126,10 +115,7 @@ export const ProjectsSection = () => {
               className="aspect-[16/10] w-full border-b-3 border-foreground object-cover object-top"
             />
             <div className="flex flex-1 flex-col p-6">
-              <div className="flex items-baseline justify-between gap-4">
-                <h3 className="font-display text-4xl uppercase">{project.title}</h3>
-                <span className="shrink-0 text-sm">{project.date}</span>
-              </div>
+              <h3 className="font-display text-4xl uppercase">{project.title}</h3>
               <p className="mb-5 mt-2 text-sm leading-relaxed">{project.description}</p>
               <ul className="mb-6 flex flex-wrap gap-2">
                 {project.tags.map((tag) => (

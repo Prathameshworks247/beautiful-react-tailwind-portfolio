@@ -16,7 +16,7 @@ export const ThemeToggle = () => {
     <button
       onClick={toggle}
       aria-label={isDark ? "Switch to light mode" : "Switch to dark mode"}
-      className="fixed bottom-5 right-5 z-20 cursor-pointer border-3 border-foreground bg-background p-3 transition-colors hover:bg-foreground hover:text-background"
+      className="fixed bottom-5 right-5 z-20 border-3 border-foreground bg-background p-3 transition-colors hover:bg-foreground hover:text-background"
     >
       {isDark ? <Sun size={20} /> : <Moon size={20} />}
     </button>

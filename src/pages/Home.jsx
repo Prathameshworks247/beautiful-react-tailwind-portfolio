@@ -6,11 +6,12 @@ import { AboutSection } from "../components/AboutSection";
 import { ExperienceSection } from "../components/ExperienceSection";
 import { SkillsSection } from "../components/SkillsSection";
 import { ProjectsSection } from "../components/ProjectsSection";
+import { Duck } from "../components/Duck";
 import { Footer } from "../components/Footer";
 
 export const Home = () => {
   return (
-    <div className="relative min-h-screen overflow-x-hidden">
+    <div className="relative min-h-screen overflow-x-clip">
       <Ticker />
       <ResumeRibbons />
       <ThemeToggle />
@@ -22,6 +23,7 @@ export const Home = () => {
         <AboutSection />
       </main>
       <Footer />
+      <Duck />
     </div>
   );
 };

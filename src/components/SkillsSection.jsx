@@ -1,6 +1,7 @@
 const skills = {
   Languages: ["Python", "Go", "C", "C++", "TypeScript", "JavaScript", "SQL"],
-  Backend: ["FastAPI", "Node.js", "Express", "REST", "WebSockets", "Protocol Buffers", "Microservices", "pytest"],
+  Backend: ["FastAPI", "Node.js", "Express", "REST", "WebSockets", "Protocol Buffers", "Microservices", "pytest", "WebRTC", "LiveKit"],
+  Frontend: ["React", "Next.js"],
   "AI & ML": ["PyTorch", "scikit-learn", "RAG", "LangChain", "FAISS", "Tool Calling", "Computer Vision", "ONNX Runtime", "Speech (STT/TTS)"],
   "Data & Messaging": ["PostgreSQL", "Redis", "MongoDB", "RabbitMQ", "Celery"],
   "Cloud & DevOps": ["AWS", "Docker", "Linux", "CI/CD", "Prometheus", "Grafana"],
