@@ -12,7 +12,7 @@ export const Footer = () => {
         <a href="tel:+918767825953" className="underline hover:text-accent">
           +91 87678 25953
         </a>{" "}
-        · Kolhapur, Maharashtra
+        · Bengaluru, Karnataka
       </p>
       <div className="mt-8 flex justify-center gap-6">
         {socials.map((s) => (
